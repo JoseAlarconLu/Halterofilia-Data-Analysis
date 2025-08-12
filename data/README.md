@@ -1,0 +1,1 @@
+Datasets oficiales del Campeonato Europeo de Halterofilia para los años 2019 y 2020.
